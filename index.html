@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio de TI · Pedro Cardoso Barbosa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HTML semântico identifica a apresentação, o conteúdo principal e o rodapé. -->
+  <header class="hero">
+    <div class="shell">
+      <p class="role">Portfólio de TI · Desenvolvimento de sistemas</p>
+      <h1>Pedro Cardoso Barbosa</h1>
+      <p class="intro">Estudante de ADS. Crio, testo e mantenho sistemas para resolver problemas reais, com foco em programação.</p>
+      <a href="#projetos">Ver projetos</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="sobre" class="sobre" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Sobre mim</h2>
+      <p>
+        Sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário de Brasília.
+        O curso é tecnológico e prático, e me prepara para criar, testar, publicar e manter sistemas.
+        Quero me tornar um programador que avalia situações diversas e se adapta para resolvê-las,
+        além de desenvolver jogos indie.
+      </p>
+
+      <h3>Habilidades</h3>
+      <ul class="tags">
+        <li>Python</li>
+        <li>Java</li>
+        <li>JavaScript</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>SQL (Oracle)</li>
+        <li>DDL e DML</li>
+        <li>UML</li>
+        <li>BR Modelo</li>
+      </ul>
+
+      <h3>Idiomas</h3>
+      <ul class="tags">
+        <li>Português: fluente</li>
+        <li>Inglês: intermediário</li>
+        <li>Espanhol: básico</li>
+        <li>Francês: básico</li>
+      </ul>
+
+      <h3>Fora do código</h3>
+      <p>Leitura de ficção científica, true crime, mangás e conhecimentos gerais. Também gosto de games, música eletrônica, grafite e desenho.</p>
+    </section>
+
+    <section id="projetos" aria-labelledby="titulo-projetos">
+      <h2 id="titulo-projetos">Projetos</h2>
+      <p>Repositórios públicos que desenvolvi no GitHub.</p>
+      <!-- A busca e a categoria podem ser usadas juntas. -->
+      <div class="filters">
+        <div><label for="busca">Buscar projeto</label>
+<input id="busca" type="search" placeholder="Ex.: JavaScript"></div>
+        <div><label for="categoria">Categoria</label>
+<select id="categoria"><option value="">Todas</option><option>Portfólio</option><option>Atividades</option></select></div>
+        <div><button id="limpar" type="button">Limpar filtros</button></div>
+      </div>
+      <p id="status" class="status" role="status">3 projetos encontrados</p>
+      <div id="lista" class="grid">
+        <article class="project" data-categoria="Portfólio">
+          <p class="category">Portfólio</p>
+          <h3>Portfólio web</h3>
+          <p>Site estático com perfil, projetos e currículo, publicado com GitHub Pages.</p>
+          <p class="stack">HTML · CSS · JavaScript · GitHub Pages</p>
+          <p><a href="https://github.com/Peter-Hubdev/GITHUBPAGES">Ver repositório GITHUBPAGES no GitHub</a></p>
+        </article>
+        <article class="project" data-categoria="Atividades">
+          <p class="category">Atividades</p>
+          <h3>Exercícios de HTML, CSS e JavaScript</h3>
+          <p>Atividades da disciplina organizadas por tema: HTML e CSS, framework CSS e JavaScript (aulas 1 a 3).</p>
+          <p class="stack">HTML · CSS · JavaScript · Git</p>
+          <p><a href="https://github.com/Peter-Hubdev/Desenvolvimento-de-Interfaces">Ver repositório Desenvolvimento-de-Interfaces no GitHub</a></p>
+        </article>
+        <article class="project" data-categoria="Atividades">
+          <p class="category">Atividades</p>
+          <h3>Materiais da disciplina</h3>
+          <p>Materiais e atividades de Desenvolvimento de Interfaces reunidos na pasta DI-ATIVIDADES.</p>
+          <p class="stack">HTML · CSS · JavaScript · Markdown</p>
+          <p><a href="https://github.com/Peter-Hubdev/Desenvolvimento_Interfaces">Ver repositório Desenvolvimento_Interfaces no GitHub</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="calculadora" aria-labelledby="titulo-calculadora">
+      <h2 id="titulo-calculadora">Calculadora de média</h2>
+      <p>Demonstração em JavaScript: informe o nome e três notas entre 0 e 10 para ver a média e a situação do aluno.</p>
+      <div class="campos">
+        <div class="campo">
+          <label for="nome-aluno">Nome do aluno</label>
+          <input id="nome-aluno" type="text" autocomplete="name">
+        </div>
+        <div class="campo">
+          <label for="nota1">Nota 1</label>
+          <input id="nota1" type="number" min="0" max="10" step="0.1">
+        </div>
+        <div class="campo">
+          <label for="nota2">Nota 2</label>
+          <input id="nota2" type="number" min="0" max="10" step="0.1">
+        </div>
+        <div class="campo">
+          <label for="nota3">Nota 3</label>
+          <input id="nota3" type="number" min="0" max="10" step="0.1">
+        </div>
+        <div class="campo">
+          <button id="calcular" class="botao" type="button">Calcular média</button>
+        </div>
+      </div>
+      <p id="resultado" class="resultado" aria-live="polite">Aguardando dados...</p>
+      <p class="nota">Regras: Aprovado (média 7 ou mais), Recuperação (de 5 a menos de 7) e Reprovado (menos de 5).</p>
+    </section>
+
+    <section id="contato" class="contato" aria-labelledby="titulo-contato">
+      <h2 id="titulo-contato">Contato</h2>
+      <p>Envie uma mensagem pelo formulário ou use os canais abaixo.</p>
+      <form id="formulario-contato" class="campos" novalidate>
+        <div class="campo">
+          <label for="contato-nome">Nome</label>
+          <input id="contato-nome" type="text" autocomplete="name">
+        </div>
+        <div class="campo">
+          <label for="contato-email">E-mail</label>
+          <input id="contato-email" type="email" autocomplete="email">
+        </div>
+        <div class="campo">
+          <label for="contato-mensagem">Mensagem</label>
+          <textarea id="contato-mensagem" rows="5"></textarea>
+        </div>
+        <div class="campo">
+          <button id="enviar-contato" class="botao" type="button">Enviar mensagem</button>
+        </div>
+        <p id="resposta-contato" class="resultado" aria-live="polite"></p>
+      </form>
+
+      <h3>Outros canais</h3>
+      <ul>
+        <li><a href="mailto:pedrocbarbosa27@gmail.com">pedrocbarbosa27@gmail.com</a></li>
+        <li><a href="https://github.com/Peter-Hubdev">github.com/Peter-Hubdev</a></li>
+        <li><a href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/">linkedin.com/in/pedro-cardoso-1b82a32a5</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><div class="shell">Pedro Cardoso Barbosa · Portfólio de TI</div></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

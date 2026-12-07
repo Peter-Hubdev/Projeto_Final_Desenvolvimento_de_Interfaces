@@ -1,0 +1,269 @@
+/* ==========================================================================
+   Identidade visual compartilhada para facilitar a comparação.
+   ========================================================================== */
+
+/* 1. Variáveis de cor
+   ========================================================================== */
+:root {
+  --branco: white;
+  --fundo: #f7f5fa;
+  --texto: #241634;
+  --texto-suave: #554461;
+  --roxo-escuro: #33164a;
+  --roxo: #75409b;
+  --roxo-medio: #65318a;
+  --roxo-claro: #eedff7;
+  --lilas: #e9c5fa;
+  --foco: #9d4bc6;
+  --borda: #ded4e8;
+  --borda-campo: #786685;
+}
+
+/* 2. Base e reset
+   ========================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 4px; }
+[hidden] { display: none !important; }
+
+/* Container centralizado usado em todas as seções. */
+.shell {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* 3. Cabeçalho (hero)
+   ========================================================================== */
+.hero {
+  background: var(--roxo-escuro);
+  color: var(--branco);
+  padding: clamp(2.5rem, 7vw, 5.5rem) 0;
+}
+
+.role {
+  color: var(--lilas);
+  font-weight: 650;
+  margin: 0 0 .45rem;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 8vw, 5rem);
+  line-height: 1.04;
+  margin: 0 0 1rem;
+}
+
+.intro {
+  max-width: 44ch;
+  font-size: 1.15rem;
+  margin: 0;
+}
+
+.hero a {
+  color: var(--branco);
+  display: inline-block;
+  margin-top: 1.25rem;
+  text-underline-offset: .25em;
+}
+
+/* 4. Conteúdo principal e seções
+   ========================================================================== */
+main { padding-block: 2.5rem 3.5rem; }
+
+section + section { margin-top: 3rem; }
+
+h2 {
+  font-size: 2rem;
+  margin: 0 0 .9rem;
+}
+
+/* 5. Seção "Sobre mim": texto, habilidades e idiomas
+   ========================================================================== */
+.sobre p { max-width: 65ch; }
+
+.sobre h3 {
+  font-size: 1.1rem;
+  margin: 1.5rem 0 .6rem;
+}
+
+.tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.tags li {
+  background: var(--branco);
+  border: 1px solid var(--borda-campo);
+  border-radius: 999px;
+  padding: .2rem .8rem;
+  font-size: .9rem;
+}
+
+/* 6. Formulários: busca, calculadora e contato
+   Os três usam os mesmos campos, botões e área de resultado.
+   ========================================================================== */
+
+/* Busca e filtro: três colunas no desktop, empilhados no celular. */
+.filters,
+.campos {
+  display: grid;
+  gap: 1rem;
+}
+
+.filters { align-items: end; margin-bottom: .75rem; }
+.campos { max-width: 560px; }
+
+.campo label,
+.filters label {
+  display: block;
+  font-weight: 650;
+  margin-bottom: .25rem;
+}
+
+.campo input,
+.campo textarea,
+.botao,
+.filters input,
+.filters select,
+.filters button {
+  width: 100%;
+  min-height: 2.55rem;
+  padding: .4rem .75rem;
+  border: 1px solid var(--borda-campo);
+  border-radius: .375rem;
+  background: var(--branco);
+  color: var(--texto);
+  font: inherit;
+}
+
+.campo textarea {
+  min-height: 7rem;
+  resize: vertical;
+}
+
+.filters button { cursor: pointer; }
+.filters button:hover { background: var(--roxo-claro); }
+
+/* Botão principal: calcular e enviar. */
+.botao {
+  background: var(--roxo-medio);
+  border-color: var(--roxo-medio);
+  color: var(--branco);
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.botao:hover { background: var(--roxo-escuro); }
+
+/* Área de mensagens: resultado da calculadora e resposta do contato. */
+.resultado {
+  margin: 0;
+  min-height: 3rem;
+  padding: .9rem 1rem;
+  background: var(--roxo-claro);
+  border-radius: .375rem;
+}
+
+.nota {
+  color: var(--texto-suave);
+  font-size: .9rem;
+}
+
+.status {
+  margin: .8rem 0 1rem;
+  color: var(--texto-suave);
+}
+
+/* 7. Cartões de projetos
+   ========================================================================== */
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.project {
+  height: 100%;
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-top: 4px solid var(--roxo);
+  border-radius: .75rem;
+  padding: 1.25rem;
+}
+
+.project h3 {
+  font-size: 1.25rem;
+  margin: 0 0 .45rem;
+}
+
+.project p { margin-bottom: .65rem; }
+
+.category {
+  color: var(--roxo-medio);
+  font-size: .85rem;
+  font-weight: 750;
+  margin: 0 0 .35rem;
+}
+
+.stack {
+  color: var(--texto-suave);
+  font-size: .9rem;
+}
+
+.project a {
+  color: var(--roxo-medio);
+  font-weight: 650;
+  text-underline-offset: .2em;
+}
+
+/* 8. Contato: canais de contato
+   ========================================================================== */
+.contato h3 {
+  font-size: 1.1rem;
+  margin: 2rem 0 .6rem;
+}
+
+.contato ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: .5rem;
+}
+
+.contato a {
+  color: var(--roxo-medio);
+  font-weight: 650;
+  text-underline-offset: .2em;
+}
+
+/* 9. Rodapé
+   ========================================================================== */
+footer {
+  border-top: 1px solid var(--borda);
+  padding-block: 1.1rem;
+  color: var(--texto-suave);
+}
+
+/* 10. Responsividade (sempre por último)
+   Tablet a partir de 768px: busca em linha e cartões em 2 colunas.
+   Desktop a partir de 992px: cartões em 3 colunas.
+   ========================================================================== */
+@media (min-width: 768px) {
+  .filters { grid-template-columns: 2fr 1.33fr .67fr; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 992px) {
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
