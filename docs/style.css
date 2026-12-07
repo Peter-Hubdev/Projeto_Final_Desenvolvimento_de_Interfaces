@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000000;
+  color: #f2f2f2;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+.encima {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 24px 16px;
+  background-color: #000000;
+}
+
+.encima h1 {
+  margin: 16px 0 0;
+  color: #ffffff;
+}
+
+/* Faixa decorativa em xadrez */
+.xadrez {
+  height: 100px;
+  margin: 0;
+  background-color: #ffffff;
+  background-image: conic-gradient(#000000 25%, #ffffff 0 50%, #000000 0 75%, #ffffff 0);
+  background-size: 40px 40px;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* Frase de apresentação */
+.Apresenta_1 {
+  text-align: center;
+  font-style: italic;
+  color: #f7f0f0;
+}
+
+/* Caixa de texto (introdução) */
+.caixa_texto {
+  background-color: #aa0e0b;
+  border-radius: 8px;
+  padding: 16px 24px;
+  margin-bottom: 24px;
+}
+
+.caixa_texto h2 {
+  margin-top: 0;
+  color: #f1f1f1;
+}
+
+.caixa_texto p {
+  text-align: center;
+  font-style: italic;
+  color: #fcfcfc;
+}
+
+/* Botão de mostrar/ocultar ingredientes */
+#btn-ingredientes {
+  display: block;
+  margin: 0 auto 24px;
+  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #000000;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Grade de massa e recheio */
+.grade {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.grade h3 {
+  margin-top: 0;
+  color: #f1ecec;
+}
+
+/* Blocos vermelhos (ingredientes, utensílios, preparo) */
+.titu {
+  background-color: #c40c09;
+  border-radius: 8px;
+  padding: 16px 24px;
+  margin-bottom: 24px;
+}
+
+.titu h2 {
+  margin-top: 0;
+}
+
+/* Passos do preparo */
+#contador {
+  font-weight: bold;
+}
+
+#preparo li {
+  cursor: pointer;
+}
+
+#preparo li.feito {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Indicador de foco para navegação pelo teclado */
+button:focus-visible,
+#preparo li:focus-visible {
+  outline: 3px solid #ffd54a;
+  outline-offset: 2px;
+}
+
+/* Rodapé */
+.rodape {
+  text-align: center;
+  padding: 16px;
+  background-color: #000000;
+  color: #cccccc;
+}
+
+/* Responsividade: em telas pequenas, massa e recheio empilhados */
+@media (max-width: 600px) {
+  .grade {
+    grid-template-columns: 1fr;
+  }
+}
