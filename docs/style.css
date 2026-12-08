@@ -132,7 +132,6 @@ h2 {
 }
 
 .campo input,
-.campo textarea,
 .botao,
 .filters input,
 .filters select,
@@ -145,11 +144,6 @@ h2 {
   background: var(--branco);
   color: var(--texto);
   font: inherit;
-}
-
-.campo textarea {
-  min-height: 7rem;
-  resize: vertical;
 }
 
 .filters button { cursor: pointer; }
@@ -166,7 +160,7 @@ h2 {
 
 .botao:hover { background: var(--roxo-escuro); }
 
-/* Área de mensagens: resultado da calculadora e resposta do contato. */
+/* Área de mensagens: resultado da calculadora. */
 .resultado {
   margin: 0;
   min-height: 3rem;
