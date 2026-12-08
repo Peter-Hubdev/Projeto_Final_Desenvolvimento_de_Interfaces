@@ -76,9 +76,11 @@ Os testes foram feitos com jsdom, um ambiente que simula o navegador no computad
 
 Não testei o caso de nota não numérica, porque o campo `type="number"` do navegador já impede a digitação de letras. Também não verifiquei o visual em um navegador real. Antes da apresentação, abra a página, teste o celular (usando as ferramentas de desenvolvedor) e confira a navegação pelo teclado com a tecla Tab.
 
-## Protótipo
+## Protótipos
 
-Protótipo da interface: *a adicionar nesta pasta (por exemplo, `prototipo/`), com o link do Figma ou a imagem exportada.*
+Protótipo da interface: 
+![Protótipo_tela_pc](protótipo_tela_pc.jpg)
+![Protótipo_tela_celular](protótipo_tela_celular.jpg)
 
 ## Autor
 
