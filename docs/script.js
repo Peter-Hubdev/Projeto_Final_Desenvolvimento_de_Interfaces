@@ -100,37 +100,3 @@ botaoCalcular.addEventListener('click', () => {
   const situacao = classificar(media)
   resultado.textContent = `${estudante}: média ${media.toFixed(1)}. Situação: ${situacao}.`
 })
-
-/* ==========================================================================
-   Formulário de contato: validação de campos
-   Não há servidor neste projeto, então a mensagem só é validada na página.
-   ========================================================================== */
-
-const contatoNome = document.querySelector('#contato-nome')
-const contatoEmail = document.querySelector('#contato-email')
-const contatoMensagem = document.querySelector('#contato-mensagem')
-const botaoEnviar = document.querySelector('#enviar-contato')
-const respostaContato = document.querySelector('#resposta-contato')
-
-botaoEnviar.addEventListener('click', () => {
-  const nome = contatoNome.value.trim()
-  const email = contatoEmail.value.trim()
-  const mensagem = contatoMensagem.value.trim()
-
-  if (nome === '') {
-    respostaContato.textContent = 'Informe seu nome.'
-    return
-  }
-
-  if (!email.includes('@') || !email.includes('.')) {
-    respostaContato.textContent = 'Informe um e-mail válido.'
-    return
-  }
-
-  if (mensagem.length < 10) {
-    respostaContato.textContent = 'A mensagem precisa ter pelo menos 10 caracteres.'
-    return
-  }
-
-  respostaContato.textContent = `Obrigado, ${nome}! Sua mensagem foi validada.`
-})
