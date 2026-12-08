@@ -11,12 +11,11 @@ Apresentar quem eu sou, minhas habilidades, idiomas e projetos, além de formas 
 ## Estrutura de pastas
 
 ```
-Projeto Final/
-├── index.html        Estrutura e conteúdo da página
-├── css/
-│   └── style.css     Estilos, layout e responsividade
-├── js/
-│   └── script.js     Comportamento: busca, calculadora e validação
+Projeto Final/       
+|   └── docs/
+|       ├── index.html    Estrutura e conteúdo da página
+│       |── style.css     Estilos, layout e responsividade
+|       └── script.js     Comportamento: busca, calculadora e validação
 └── README.md         Documentação do projeto
 ```
 
