@@ -86,5 +86,5 @@ Protótipo da interface:
 
 Pedro Cardoso Barbosa · [GitHub](https://github.com/Peter-Hubdev) · [LinkedIn](https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/) · pedrocbarbosa27@gmail.com
 
-#  Uso de Inteligência Artificial ou Transparência sobre IA
-No projeto foi usado a IA da Antrophic Claude para fazer a estrutura e colocar elementos para a página ficar mais responsiva e com mais acessibilidade.
+# Transparência sobre o uso de IA
+No projeto foi usado a IA da Antrophic: Claude, para fazer a estrutura e colocar elementos para a página ficar mais responsiva e com mais acessibilidade.
