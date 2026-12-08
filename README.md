@@ -67,7 +67,6 @@ Essas regras são as mesmas do projeto da Aula 3. Na Aula 2, o exercício usava 
 
 1. **Projetos:** `atualizarProjetos()` percorre os cartões com um `for`, verifica se o texto contém a busca e se a categoria confere, e define `hidden` para mostrar ou esconder cada um. Depois atualiza a contagem.
 2. **Calculadora:** ao clicar em "Calcular média", o código verifica campos vazios, converte as notas com `Number()`, valida a faixa de 0 a 10, calcula com `calcularMedia()`, classifica com `classificar()` e mostra o resultado com `textContent`.
-3. **Contato:** ao clicar em "Enviar mensagem", o código valida nome, e-mail e mensagem (pelo menos 10 caracteres) e mostra a resposta na página.
 
 O formulário de contato **não envia a mensagem para um servidor**, porque o projeto não tem back-end. Ele apenas valida os campos.
 
@@ -77,7 +76,6 @@ Os testes foram feitos com jsdom, um ambiente que simula o navegador no computad
 
 - **Calculadora (12):** campos vazios, notas -1 e 11, médias 4, 5, 6, 6.7, 7 e 8, e o exemplo do material (Mariana: 8, 7 e 9).
 - **Busca e filtros (9):** estado inicial, busca com e sem maiúsculas, busca sem resultado, filtro por categoria, busca e categoria combinadas e limpeza dos filtros.
-- **Contato (5):** nome vazio, e-mail sem @ ou vazio, mensagem com 9 caracteres e dados válidos.
 
 Não testei o caso de nota não numérica, porque o campo `type="number"` do navegador já impede a digitação de letras. Também não verifiquei o visual em um navegador real. Antes da apresentação, abra a página, teste o celular (usando as ferramentas de desenvolvedor) e confira a navegação pelo teclado com a tecla Tab.
 
@@ -88,3 +86,6 @@ Protótipo da interface: *a adicionar nesta pasta (por exemplo, `prototipo/`), c
 ## Autor
 
 Pedro Cardoso Barbosa · [GitHub](https://github.com/Peter-Hubdev) · [LinkedIn](https://www.linkedin.com/in/pedro-cardoso-1b82a32a5/) · pedrocbarbosa27@gmail.com
+
+#  Uso de Inteligência Artificial ou Transparência sobre IA
+No projeto foi usado a IA da Antrophic Claude para fazer a estrutura e colocar elementos para a página ficar mais responsiva e com mais acessibilidade.
