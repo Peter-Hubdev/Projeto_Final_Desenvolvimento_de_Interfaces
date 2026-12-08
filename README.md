@@ -6,7 +6,7 @@ Projeto desenvolvido para a 3ª Avaliação da disciplina de construção de int
 
 ## Proposta
 
-Apresentar quem eu sou, minhas habilidades, idiomas e projetos, além de formas de contato. A página tem três partes interativas em JavaScript: busca e filtro de projetos, uma calculadora de média e um formulário de contato com validação.
+Apresentar quem eu sou, minhas habilidades, idiomas e projetos, além de formas de contato. A página tem três partes interativas em JavaScript: busca e filtro de projetos e uma calculadora de média.
 
 ## Estrutura de pastas
 
@@ -15,7 +15,7 @@ Projeto Final/
 |   └── docs/
 |       ├── index.html    Estrutura e conteúdo da página
 │       |── style.css     Estilos, layout e responsividade
-|       └── script.js     Comportamento: busca, calculadora e validação
+|       └── script.js     Comportamento: busca e calculadora
 └── README.md         Documentação do projeto
 ```
 
