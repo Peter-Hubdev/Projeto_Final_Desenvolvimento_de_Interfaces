@@ -68,9 +68,6 @@ Essas regras são as mesmas do projeto da Aula 3. Na Aula 2, o exercício usava 
 1. **Projetos:** `atualizarProjetos()` percorre os cartões com um `for`, verifica se o texto contém a busca e se a categoria confere, e define `hidden` para mostrar ou esconder cada um. Depois atualiza a contagem.
 2. **Calculadora:** ao clicar em "Calcular média", o código verifica campos vazios, converte as notas com `Number()`, valida a faixa de 0 a 10, calcula com `calcularMedia()`, classifica com `classificar()` e mostra o resultado com `textContent`.
 
-O formulário de contato **não envia a mensagem para um servidor**, porque o projeto não tem back-end. Ele apenas valida os campos.
-
-## Testes realizados
 
 Os testes foram feitos com jsdom, um ambiente que simula o navegador no computador. Foram 26 verificações automáticas:
 
